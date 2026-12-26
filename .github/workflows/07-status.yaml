@@ -11,7 +11,9 @@ jobs:
       # Main job steps
       # -------------------------
       - name: Checkout
-        run: echo "Cloning repo..."
+        run: |
+          echo "Sleeping for 10 minutes..."
+          sleep 60
 
       - name: Run build
         run: |
